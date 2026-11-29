@@ -23,6 +23,7 @@ I received the B.E. degree in computer science and technology from University of
 
 What's News
 ======
+* **Nov 29, 2026** "Dual-Aligned Clustering Ensemble" has been accepted by TKDE.
 * **Oct 12, 2026** "Stable Multi-view Representation Learning for Out-of-Distribution Classification" has benn accepted by Information Fusion.
 * **Oct 8, 2026** I'm selected for the World's Top 2% Scientists List (single year data).
 * **Jul 10, 2026** "Rethinking Uncertainty in Active Learning for Image Classification: When Confidence Is Misleading" has been accepted by ACM MM 2026.
@@ -51,6 +52,7 @@ What's News
 Researches
 ======
 * **Clustering Ensemble**
+  * **Peng Zhou**, Xu Wang, Zheng Zhang, Zhaolong Ling, Liang Du, Dual-Aligned Clustering Ensemble, *IEEE Transactions on Knowledge and Data Engineering*, 2026, Accepted.
   * **Peng Zhou**, Rongwen Li, Zhaolong Ling, Liang Du, Xinwang Liu, Fair Clustering Ensemble with Equal Cluster Capacity, *IEEE Transactions on Pattern Analysis and Machine Intelligence*, 2025,47(3), 1729-1746. 
   * Xia Ji, Jiawei Sun, Jianhua Peng, Yue Pang, **Peng Zhou (Corresponding author)**. Clustering Ensemble Based on Fuzzy Matrix Self-Enhancement. *IEEE Transactions on Knowledge and Data Engineering*, 2025, 37(1):148-161.  
   * Chen Liang, Zhiqian Dong, Sheng Yang, **Peng Zhou (Corresponding author)**, Jointly Learn the Base Clustering and Ensemble for Deep Image Clustering, *IEEE Conference on Multimedia Expo*, 2024, Accepted. 
