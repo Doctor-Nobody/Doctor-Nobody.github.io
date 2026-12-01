@@ -23,6 +23,7 @@ I received the B.E. degree in computer science and technology from University of
 
 What's News
 ======
+* **Dec 1, 2026** Three papers "Everything Comes with a Price: Cost-aware Active Learning with Partial Feedback", "Beyond Co-Association: Contextual Cluster-Relation Kernel Learning for Ensemble Clustering", and "Learning in Flat Directions: Flatness-Aware Regularization for Continual Learning" have been accepted by AAAI 2027.
 * **Nov 29, 2026** "Dual-Aligned Clustering Ensemble" has been accepted by TKDE.
 * **Oct 12, 2026** "Stable Multi-view Representation Learning for Out-of-Distribution Classification" has benn accepted by Information Fusion.
 * **Oct 8, 2026** I'm selected for the World's Top 2% Scientists List (single year data).
