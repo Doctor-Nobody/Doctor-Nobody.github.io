@@ -80,7 +80,8 @@ Researches
   * **Peng Zhou**, Rongwen Li, Liang Du. Fair Kernel K-Means: from Single Kernel towards Multiple Kernel. *The Thirty-eighth Annual Conference on Neural Information Processing Systems (NeurIPS 2024)*, 2024.
 
 * **Active Learning**
-  * Zilong Ling, Huabin Wang, Liang Du, Xuejun Li, **Peng Zhou (Corresponding author)**. Rethinking Uncertainty in Active Learning for Image Classification: When Confidence Is Misleading, *ACM International Conference on Multimedia (ACM MM 2026)*, 2026, Accepted. 
+  * Zhuozhuo Dong, Zilong Ling, Huabin Wang, Yan Chen, Bingbing Jiang, Liang Du, **Peng Zhou (Corresponding author)**. Everything Comes with a Price: Cost-aware Active Learning with Partial Feedback, *The 41st AAAI Conference on Artificial Intelligence (AAAI)*, 2027, Accepted.
+  * Zilong Ling, Huabin Wang, Liang Du, Xuejun Li, **Peng Zhou (Corresponding author)**. Rethinking Uncertainty in Active Learning for Image Classification: When Confidence Is Misleading, *ACM International Conference on Multimedia (ACM MM 2026)*, 2026:6089-6098. 
   * Helin Zhao, Wei Chen, **Peng Zhou (Corresponding author)**. Active Deep Multi-view Clustering, *The 33th International Joint Conference on Artificial Intelligence (IJCAI)*, South Korea, 2024:5554-5562.
   * Helin Zhao, Wei Chen, **Peng Zhou (Corresponding author)**, Deep Self-paced Active Learning for Image Clustering, *IEEE Conference on Multimedia Expo*, 2024. 
   * **Peng Zhou**, Bicheng Sun, Xinwang Liu, Liang Du, Xuejun Li, Active Clustering Ensemble with Self-paced Learning, *IEEE Transactions on Neural Networks and Learning Systems*,2024,35(9):12186-12200.
