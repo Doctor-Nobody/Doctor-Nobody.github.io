@@ -18,7 +18,7 @@ redirect_from:
   gtag('config', 'G-T0S164QJL9');
 </script>
 
-I received the B.E. degree in computer science and technology from University of Science and Technology of China in 2011, and Ph.D degree in Computer Science from Institute of Software, Chinese Academy of Sciences in 2017. I am currently a Professor in Anhui University. My research interests include clustering ensemble, multi-view learning, feature selection and so on. I have published 90+ papers in highly regarded conferences and journals, including NeurIPS, ICML, IJCAI, AAAI, ACM MM, SDM, ICDM, IEEE TPAMI, IEEE TKDE, IEEE TNNLS, IEEE TCYB, ACM TKDD, PR, etc. I have served as Area Chair or Senior Program Committee for NeurIPS, ICLR, ICML, IJCAI, AAAI, and reviewer for IEEE TPAMI, IEEE TKDE, IEEE TNNLS, IEEE TCYB, etc. In 2025 and 2026, I'm selected for the World's Top 2% Scientists List.
+I received the B.E. degree in computer science and technology from University of Science and Technology of China in 2011, and Ph.D degree in Computer Science from Institute of Software, Chinese Academy of Sciences in 2017. I am currently a Professor in Anhui University. My research interests include machine learning, multi-view learning, trustworthy clustering and so on. I have published 100+ papers in highly regarded conferences and journals, including NeurIPS, ICML, ICLR, IJCAI, AAAI, ACM MM, IEEE TPAMI, IEEE TKDE, IEEE TMM, IEEE TNNLS, IEEE TCYB, ACM TKDD, etc. I have served as Area Chair or Senior Program Committee for NeurIPS, ICLR, ICML, IJCAI, AAAI, and reviewer for IEEE TPAMI, IEEE TIP, IEEE TKDE, IEEE TNNLS, IEEE TCYB, etc. I've been selected for the World's Top 2% Scientists List for multiple years.
 
 
 What's News
